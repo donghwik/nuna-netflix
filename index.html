@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>개구리 Netflix</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">개구리 Netflix</div>
+        <div class="navbar-search">
+            <input type="text" id="search-input" placeholder="영화 제목을 검색하세요...">
+        </div>
+    </nav>
+
+    <div class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 id="hero-title"></h1>
+            <p id="hero-description"></p>
+        </div>
+    </div>
+
+    <section class="container">
+        <h2 class="section-title">현재 상영 중인 영화</h2>
+        <div class="movie-grid" id="movie-grid"></div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
